@@ -2,9 +2,27 @@
 
 把一句“这场打得太慢，没有力量”变成一组能拍、能剪、能逐帧检查的镜头。
 
-**[下载 v0.1.0 安装包](https://github.com/doctorllll/action-video-director/releases/download/v0.1.0/action-video-director-v0.1.0.zip)**　·　[读 Skill](SKILL.md)　·　[一分钟赛事片](references/one-minute.md)　·　[样片返工表](references/action.md)
+**[下载 v0.1.0 安装包](https://github.com/doctorllll/action-video-director/releases/download/v0.1.0/action-video-director-v0.1.0.zip)**　·　[读 Skill](SKILL.md)　·　[成片案例](#成片案例)　·　[样片返工表](references/action.md)
 
 适用于动作短片、赛事开场、动画打戏和体育镜头。用自然语言就能开始。先排分镜，再根据视频模型实际支持的时长、首尾帧或多图参考组织提示词。随包工具在本地运行，不含模型服务，不需要账号或 API 密钥。
+
+## 成片案例
+
+**《对面见》**　卓建杯王者荣耀争霸赛开赛宣传片 · 60 秒 · 水墨动画 · 无对白
+
+在会议室，她接住他抛来的一支笔。到了峡谷，她撑开红伞，接住他射来的一支箭。
+
+https://github.com/user-attachments/assets/248cf7e0-e12e-4109-a52a-aad85899f9e3
+
+**[下载完整原片（MP4，48.8 MB）](https://github.com/doctorllll/action-video-director/releases/download/v0.1.0/duimianjian-opening-60s-480p.mp4?download=1)**　·　[团战分镜示例](assets/teamfight.json)　·　[一分钟剪辑示例](references/one-minute.md)
+
+| 00:14　冲刺变身 | 00:42　枪刀交锋 | 00:55　凌空争杯 |
+| :---: | :---: | :---: |
+| ![律师向前冲刺，西装袖口化作朱墨，手里展开红伞](docs/showcase/sprint.webp) | ![从红缨枪后方看向刀手，金色火星从枪尖与刀刃的交点迸开](docs/showcase/clash.webp) | ![两队从水晶台两侧同时跃起，伸手争夺台顶的金杯](docs/showcase/trophy.webp) |
+
+**第 16–21 秒，跟着箭看一次镜头交接。** 镜头贴着蓝羽箭掠过水面，撞击声响起时切到伞心。伞手旋腕挑开箭，红伞擦过镜头，下一刻冲出来的是队友的长枪。
+
+这支片子用早期版 Skill 编排动作、规划参考帧、写逐秒提示词，再用视频模型生成镜头，最后剪辑、配乐、拟音和题字。上面的两份示例根据这次制作改写，方便换题材复用。
 
 ## 直接试一次
 
@@ -19,11 +37,11 @@
 | 1.3–2.4 秒 | 贴地看蓝衣急刹，左手从球下挑起。跟球抬到顶灯。 | 鞋底先响，风声随后抬起。 | 前脚先着地，球才转向左上。 |
 | 2.4–4.2 秒 | 从同一盏灯下摇，白衣退到后场。蹬地、转肩，贴近拍框看回弹。 | 音乐空半拍，击球只响一次。 | 离地后击中，球托朝右下，手臂完成随挥。 |
 
-## 看完整的多人动作
+## 改编这场团战
 
 [45 秒水墨团战](assets/teamfight.json) 从两个人奔跑中变身开始。先跟离弦的箭，再跟受力的伞，伞面一掠，镜头交给伞下冲出的枪手。直到争杯，才重新看清两边各五人。
 
-[一分钟剪辑表](references/one-minute.md) 在主段前补上邀约，在末尾安排定格和题字，还示范怎样把 8 秒交手交给只能生成短镜的模型。两份示例都是可编辑的文字制作单，不含成片或参考图。
+[一分钟剪辑表](references/one-minute.md) 在主段前补上邀约，在末尾安排定格和题字，还示范怎样把 8 秒交手交给只能生成短镜的模型。安装包保留可编辑的文字制作单，视频和剧照单独展示在本页。
 
 ## 可选的本地工具
 
