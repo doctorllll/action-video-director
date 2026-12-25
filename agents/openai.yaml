@@ -1,0 +1,4 @@
+interface:
+  display_name: "动作分镜导演"
+  short_description: "把动作构想拆成逐秒分镜、参考帧方案和可验收的视频提示词，支持粗剪复盘"
+  default_prompt: "用 $action-video-director 把我的想法编成逐秒动作分镜，标出镜头衔接、声音落点和验收依据。先给方案，暂不生成。"

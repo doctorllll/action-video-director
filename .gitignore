@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.worktrees/
+dist/
+local/
+.env
+.env.*
+*.mp4
+*.mov
+*.webm
+*.zip
