@@ -18,7 +18,7 @@ https://github.com/user-attachments/assets/248cf7e0-e12e-4109-a52a-aad85899f9e3
 
 | 00:14　冲刺变身 | 00:42　枪刀交锋 | 00:55　凌空争杯 |
 | :---: | :---: | :---: |
-| ![律师向前冲刺，西装袖口化作朱墨，手里展开红伞](docs/showcase/sprint.webp) | ![从红缨枪后方看向刀手，金色火星从枪尖与刀刃的交点迸开](docs/showcase/clash.webp) | ![两队从水晶台两侧同时跃起，伸手争夺台顶的金杯](docs/showcase/trophy.webp) |
+| [![律师向前冲刺，西装袖口化作朱墨，手里展开红伞](https://github.com/user-attachments/assets/8caf7570-4785-49f3-98d5-f0ce10e9b609)](docs/showcase/sprint.webp) | [![从红缨枪后方看向刀手，金色火星从枪尖与刀刃的交点迸开](https://github.com/user-attachments/assets/a1c82514-0903-4576-95f0-a61ae7267520)](docs/showcase/clash.webp) | [![两队从水晶台两侧同时跃起，伸手争夺台顶的金杯](https://github.com/user-attachments/assets/56913d63-1db5-459b-8059-32110e7d77ee)](docs/showcase/trophy.webp) |
 
 **第 16–21 秒，跟着箭看一次镜头交接。** 镜头贴着蓝羽箭掠过水面，撞击声响起时切到伞心。伞手旋腕挑开箭，红伞擦过镜头，下一刻冲出来的是队友的长枪。
 
